@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>Update Profile</h1>
+
+<form
+method="POST"
+enctype="multipart/form-data"
+>
+
+    {{ form.hidden_tag() }}
+
+    <p>
+        {{ form.display_name.label }}
+    </p>
+
+    <p>
+        {{ form.display_name(
+            placeholder="Enter display name"
+        ) }}
+    </p>
+
+    <p>
+        {{ form.profile_image.label }}
+    </p>
+
+    <p>
+        {{ form.profile_image() }}
+    </p>
+
+    <p>
+        {{ form.submit() }}
+    </p>
+
+</form>
+
+{% endblock %}
